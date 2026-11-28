@@ -1,0 +1,2588 @@
+{
+  "schema": "lexlean/ci-final-qualification-receipt/1",
+  "scope": "Seven successful final recovery sequence runs: early, Ready, independent repro, postmerge CI/repro/tag/forward. Excludes prior failed recovery cycles and zero-allocated draft runs. Provider API read, no invoice.",
+  "source": "GitHub REST runs and complete per_page=50 job pagination, 2026-11-28",
+  "activation": {
+    "merge": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+    "candidate": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+    "mergedAt": "2026-11-28T08:07:48Z"
+  },
+  "rateSnapshot": {
+    "date": "2026-11-28",
+    "url": "https://docs.github.com/en/billing/reference/actions-runner-pricing",
+    "standard": {
+      "ubuntu-24.04": 0.006,
+      "ubuntu-24.04-arm": 0.005,
+      "windows-2022": 0.01,
+      "macos-15": 0.062,
+      "macos-15-intel": 0.062
+    },
+    "nominal4Core": {
+      "ubuntu-24.04": 0.012,
+      "ubuntu-24.04-arm": 0.008,
+      "windows-2022": 0.022,
+      "macos-15": 0.062,
+      "macos-15-intel": 0.062
+    },
+    "note": "Same-duration sensitivities; per-job ceiling; not billed, not matched hardware forecast"
+  },
+  "expectedReadyNames": [
+    "plan",
+    "honesty",
+    "bootstrap export",
+    "just vv (examples)",
+    "just vv (rest)",
+    "just vv (bdd-bootstrap-check)",
+    "just vv (bdd-bootstrap-gnaf)",
+    "just vv (bdd-bootstrap-print)",
+    "just vv (bdd-bootstrap-runtime)",
+    "just vv (bdd-bootstrap-lexicon-lre)",
+    "just vv (bdd-bootstrap-lexicon-lse)",
+    "just vv (bdd-bootstrap-project-text)",
+    "just vv (bdd-bootstrap-tooling-latex)",
+    "just vv (bdd-bootstrap-validate)",
+    "just vv (bdd-bootstrap-lower)",
+    "just vv (bdd-bootstrap-moves)",
+    "just vv (bdd-bootstrap-bodies)",
+    "just vv (bdd-bootstrap-succeed)",
+    "just vv (bdd-bootstrap-loops)",
+    "just vv (bdd-bootstrap-assemble)",
+    "just vv (bdd-bootstrap-package)",
+    "just vv (bdd-bootstrap-structural-grammar)",
+    "just vv (bdd-bootstrap-surface-lex)",
+    "just vv (bdd-bootstrap-surface-doc)",
+    "just vv (bdd-bootstrap-surface-tooling)",
+    "just vv (bdd-bootstrap-surface-generic)",
+    "just vv (bdd-bootstrap-terms)",
+    "just vv (bdd-compiler)",
+    "just vv (bdd-preservation)",
+    "just vv (bdd-preservation-lists)",
+    "just vv (bdd-preservation-prims)",
+    "just vv (bdd-preservation-std)",
+    "just vv (bdd-preservation-runtime)",
+    "just vv (bdd-preservation-support)",
+    "just vv (bdd-production)",
+    "just vv (bdd-verification)",
+    "just vv (bdd-bootstrap-surface-module)",
+    "just vv (bdd-bootstrap-diagnostics)",
+    "just vv (bdd-bootstrap-cli-output)",
+    "just vv (bdd-bootstrap-lock-text)",
+    "just vv (bdd-bootstrap-content-id)",
+    "just vv (bdd-bootstrap-manifest-text)",
+    "just vv (bdd-bootstrap-grammar-proof)",
+    "just vv (bdd-stdlib)",
+    "just vv (bdd-bootstrap-semantic-print)",
+    "just vv (bdd-bootstrap-semantic-read)",
+    "just vv (bdd-bootstrap-core-json)",
+    "just vv (bdd-bootstrap-core-print)",
+    "just vv (bdd-bootstrap-core-read)",
+    "just vv (bdd-bootstrap-grammar-math)",
+    "just vv (bdd-bootstrap-proposition-terms)",
+    "just vv (bdd-bootstrap-lexicon-schema)",
+    "just vv (bdd-bootstrap-lse-scopes)",
+    "just vv (bdd-bootstrap-lse-types)",
+    "just vv (bdd-bootstrap-toml-read)",
+    "just vv (bdd-bootstrap-package-ref)",
+    "just vv (bdd-bootstrap-lexicon-entry)",
+    "just vv (bdd-language-models)",
+    "just vv (bdd-wasi)",
+    "atlas (prefix)",
+    "atlas (cert4)",
+    "atlas (census-a)",
+    "atlas (census-b)",
+    "atlas (census-c)",
+    "atlas (census-d)",
+    "atlas (cert4-replay)",
+    "atlas (closure)",
+    "atlas (orbit)",
+    "atlas (pairs-a)",
+    "atlas (pairs-b)",
+    "atlas (pairs-c)",
+    "atlas (pairs-d)",
+    "atlas (join)",
+    "Windows tests (producer)",
+    "Windows tests (lower)",
+    "Windows tests (print)",
+    "Windows tests (validate)",
+    "Windows tests (moves)",
+    "build and non-Lean tests (x86_64-pc-windows-msvc)",
+    "macOS arm64 tests (producer)",
+    "macOS arm64 tests (lower)",
+    "macOS arm64 tests (print)",
+    "macOS arm64 tests (validate)",
+    "macOS arm64 tests (moves)",
+    "build and non-Lean tests (aarch64-apple-darwin)",
+    "Linux arm64 tests (producer)",
+    "Linux arm64 tests (lower)",
+    "Linux arm64 tests (print)",
+    "Linux arm64 tests (validate)",
+    "Linux arm64 tests (moves)",
+    "build and non-Lean tests (aarch64-unknown-linux-gnu)"
+  ],
+  "expectedSkips": [
+    "Intel test construction and local targets",
+    "Intel conformance (${{ matrix.lane }})",
+    "build and non-Lean tests (x86_64-apple-darwin)"
+  ],
+  "runs": [
+    {
+      "id": 46106729096,
+      "run": {
+        "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+        "attempt": 1,
+        "created": "2026-11-28T04:16:01Z",
+        "updated": "2026-11-28T05:11:50Z",
+        "event": "workflow_dispatch",
+        "status": "completed",
+        "conclusion": "success",
+        "name": "ci"
+      },
+      "count": 22,
+      "raw": [
+        {
+          "id": 140861049161,
+          "name": "plan",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194828,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T04:16:03Z",
+          "started": "2026-11-28T04:16:05Z",
+          "completed": "2026-11-28T04:16:31Z"
+        },
+        {
+          "id": 140861156373,
+          "name": "honesty",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194829,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T04:16:31Z",
+          "started": "2026-11-28T04:16:33Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862207017,
+          "name": "just vv (rest)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194843,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T04:20:52Z",
+          "started": "2026-11-28T04:20:54Z",
+          "completed": "2026-11-28T05:11:49Z"
+        },
+        {
+          "id": 140862208368,
+          "name": "Windows tests (${{ matrix.lane }})",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "windows-2022"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:52Z",
+          "started": "2026-11-28T04:20:52Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862208372,
+          "name": "atlas (prefix)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:52Z",
+          "started": "2026-11-28T04:20:52Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862208484,
+          "name": "Intel test construction and local targets",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "macos-15-intel"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:52Z",
+          "started": "2026-11-28T04:20:52Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862208521,
+          "name": "atlas (${{ matrix.shard }})",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:52Z",
+          "started": "2026-11-28T04:20:52Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862208595,
+          "name": "build and non-Lean tests (aarch64-apple-darwin)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:52Z",
+          "started": "2026-11-28T04:20:52Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862208675,
+          "name": "build and non-Lean tests (x86_64-apple-darwin)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:52Z",
+          "started": "2026-11-28T04:20:52Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862208706,
+          "name": "atlas (cert4-replay)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:52Z",
+          "started": "2026-11-28T04:20:52Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862208729,
+          "name": "Linux arm64 tests (${{ matrix.lane }})",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04-arm"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:52Z",
+          "started": "2026-11-28T04:20:52Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862208774,
+          "name": "bootstrap export",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:52Z",
+          "started": "2026-11-28T04:20:52Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862208816,
+          "name": "build and non-Lean tests (aarch64-unknown-linux-gnu)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:52Z",
+          "started": "2026-11-28T04:20:52Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862208820,
+          "name": "just vv (${{ matrix.part }})",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:52Z",
+          "started": "2026-11-28T04:20:52Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862208911,
+          "name": "atlas (cert4)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:52Z",
+          "started": "2026-11-28T04:20:52Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862208976,
+          "name": "atlas (${{ matrix.shard }})",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:52Z",
+          "started": "2026-11-28T04:20:52Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862209061,
+          "name": "build and non-Lean tests (x86_64-pc-windows-msvc)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:53Z",
+          "started": "2026-11-28T04:20:53Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862209075,
+          "name": "macOS arm64 tests (${{ matrix.lane }})",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "macos-15"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:53Z",
+          "started": "2026-11-28T04:20:53Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862209123,
+          "name": "Intel conformance (${{ matrix.lane }})",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "macos-15-intel"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:53Z",
+          "started": "2026-11-28T04:20:53Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862209243,
+          "name": "atlas (${{ matrix.shard }})",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:53Z",
+          "started": "2026-11-28T04:20:53Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862209532,
+          "name": "atlas (closure)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:53Z",
+          "started": "2026-11-28T04:20:53Z",
+          "completed": "2026-11-28T04:20:52Z"
+        },
+        {
+          "id": 140862209546,
+          "name": "atlas (join)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T04:20:53Z",
+          "started": "2026-11-28T04:20:53Z",
+          "completed": "2026-11-28T04:20:52Z"
+        }
+      ],
+      "metrics": {
+        "seconds": 3340,
+        "allocated": 3,
+        "byRunner": {
+          "ubuntu-24.04": {
+            "seconds": 3340,
+            "roundedMinutes": 57,
+            "jobs": 3
+          }
+        },
+        "byConclusion": {
+          "success": 3,
+          "skipped": 19
+        },
+        "standard": 0.342,
+        "shape": 0.684,
+        "wall": 3348
+      }
+    },
+    {
+      "id": 46111078866,
+      "run": {
+        "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+        "attempt": 1,
+        "created": "2026-11-28T05:13:01Z",
+        "updated": "2026-11-28T08:06:46Z",
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "name": "ci"
+      },
+      "count": 94,
+      "raw": [
+        {
+          "id": 140874526551,
+          "name": "plan",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194953,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:13:02Z",
+          "started": "2026-11-28T05:13:04Z",
+          "completed": "2026-11-28T05:14:09Z"
+        },
+        {
+          "id": 140874796241,
+          "name": "honesty",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194957,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:14:09Z",
+          "started": "2026-11-28T05:14:12Z",
+          "completed": "2026-11-28T05:18:18Z"
+        },
+        {
+          "id": 140875797655,
+          "name": "bootstrap export",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194961,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T06:11:10Z"
+        },
+        {
+          "id": 140875797672,
+          "name": "atlas (prefix)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194978,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T05:48:22Z"
+        },
+        {
+          "id": 140875797677,
+          "name": "macOS arm64 tests (validate)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194963,
+          "labels": [
+            "macos-15"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T06:07:16Z"
+        },
+        {
+          "id": 140875797683,
+          "name": "Windows tests (print)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194964,
+          "labels": [
+            "windows-2022"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T06:16:34Z"
+        },
+        {
+          "id": 140875797696,
+          "name": "macOS arm64 tests (producer)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194968,
+          "labels": [
+            "macos-15"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T05:29:05Z"
+        },
+        {
+          "id": 140875797697,
+          "name": "macOS arm64 tests (print)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194970,
+          "labels": [
+            "macos-15"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:21Z",
+          "completed": "2026-11-28T06:09:36Z"
+        },
+        {
+          "id": 140875797713,
+          "name": "Linux arm64 tests (print)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194962,
+          "labels": [
+            "ubuntu-24.04-arm"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:22Z",
+          "completed": "2026-11-28T06:05:12Z"
+        },
+        {
+          "id": 140875797714,
+          "name": "Windows tests (producer)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194965,
+          "labels": [
+            "windows-2022"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T05:32:50Z"
+        },
+        {
+          "id": 140875797717,
+          "name": "Windows tests (lower)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194960,
+          "labels": [
+            "windows-2022"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T08:06:13Z"
+        },
+        {
+          "id": 140875797731,
+          "name": "macOS arm64 tests (lower)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194971,
+          "labels": [
+            "macos-15"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:21Z",
+          "completed": "2026-11-28T07:13:26Z"
+        },
+        {
+          "id": 140875797735,
+          "name": "macOS arm64 tests (moves)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194969,
+          "labels": [
+            "macos-15"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T06:16:28Z"
+        },
+        {
+          "id": 140875797738,
+          "name": "Windows tests (moves)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194967,
+          "labels": [
+            "windows-2022"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T07:25:24Z"
+        },
+        {
+          "id": 140875797747,
+          "name": "Linux arm64 tests (validate)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194973,
+          "labels": [
+            "ubuntu-24.04-arm"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:22Z",
+          "completed": "2026-11-28T06:22:42Z"
+        },
+        {
+          "id": 140875797763,
+          "name": "Linux arm64 tests (producer)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194972,
+          "labels": [
+            "ubuntu-24.04-arm"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:22Z",
+          "completed": "2026-11-28T05:26:43Z"
+        },
+        {
+          "id": 140875797773,
+          "name": "Linux arm64 tests (moves)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194974,
+          "labels": [
+            "ubuntu-24.04-arm"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:22Z",
+          "completed": "2026-11-28T06:01:37Z"
+        },
+        {
+          "id": 140875797783,
+          "name": "Windows tests (validate)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194966,
+          "labels": [
+            "windows-2022"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T07:03:00Z"
+        },
+        {
+          "id": 140875797796,
+          "name": "Linux arm64 tests (lower)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194990,
+          "labels": [
+            "ubuntu-24.04-arm"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:22Z",
+          "completed": "2026-11-28T07:13:04Z"
+        },
+        {
+          "id": 140875797804,
+          "name": "just vv (bdd-preservation-prims)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194977,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T05:24:12Z"
+        },
+        {
+          "id": 140875797836,
+          "name": "just vv (bdd-preservation)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194983,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T05:53:10Z"
+        },
+        {
+          "id": 140875797844,
+          "name": "just vv (rest)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194986,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T06:34:21Z"
+        },
+        {
+          "id": 140875797856,
+          "name": "just vv (examples)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194976,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T06:22:27Z"
+        },
+        {
+          "id": 140875797862,
+          "name": "just vv (bdd-stdlib)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194975,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T05:34:08Z"
+        },
+        {
+          "id": 140875797894,
+          "name": "just vv (bdd-verification)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194985,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T05:51:20Z"
+        },
+        {
+          "id": 140875797895,
+          "name": "just vv (bdd-language-models)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194979,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T05:29:00Z"
+        },
+        {
+          "id": 140875797896,
+          "name": "just vv (bdd-compiler)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194989,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T06:15:55Z"
+        },
+        {
+          "id": 140875797901,
+          "name": "just vv (bdd-preservation-std)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194980,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T05:27:50Z"
+        },
+        {
+          "id": 140875797904,
+          "name": "just vv (bdd-preservation-lists)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194988,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:21Z",
+          "completed": "2026-11-28T05:31:09Z"
+        },
+        {
+          "id": 140875797923,
+          "name": "just vv (bdd-preservation-runtime)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194981,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:21Z",
+          "completed": "2026-11-28T05:27:03Z"
+        },
+        {
+          "id": 140875797971,
+          "name": "just vv (bdd-preservation-support)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194982,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T05:34:24Z"
+        },
+        {
+          "id": 140875797983,
+          "name": "just vv (bdd-wasi)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194984,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T05:30:10Z"
+        },
+        {
+          "id": 140875797995,
+          "name": "just vv (bdd-production)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194987,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:20Z",
+          "completed": "2026-11-28T06:15:50Z"
+        },
+        {
+          "id": 140875798789,
+          "name": "Intel conformance (${{ matrix.lane }})",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "macos-15-intel"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:18Z",
+          "completed": "2026-11-28T05:18:18Z"
+        },
+        {
+          "id": 140875799162,
+          "name": "build and non-Lean tests (x86_64-apple-darwin)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:18Z",
+          "completed": "2026-11-28T05:18:18Z"
+        },
+        {
+          "id": 140875799224,
+          "name": "Intel test construction and local targets",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": null,
+          "labels": [
+            "macos-15-intel"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T05:18:18Z",
+          "started": "2026-11-28T05:18:18Z",
+          "completed": "2026-11-28T05:18:18Z"
+        },
+        {
+          "id": 140882806302,
+          "name": "atlas (census-a)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195096,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:48:22Z",
+          "started": "2026-11-28T05:48:25Z",
+          "completed": "2026-11-28T05:58:44Z"
+        },
+        {
+          "id": 140882806322,
+          "name": "atlas (cert4)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195095,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:48:22Z",
+          "started": "2026-11-28T05:48:24Z",
+          "completed": "2026-11-28T05:51:11Z"
+        },
+        {
+          "id": 140882806360,
+          "name": "atlas (census-b)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195098,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:48:22Z",
+          "started": "2026-11-28T05:48:24Z",
+          "completed": "2026-11-28T05:55:58Z"
+        },
+        {
+          "id": 140882806376,
+          "name": "atlas (census-d)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195097,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:48:22Z",
+          "started": "2026-11-28T05:48:24Z",
+          "completed": "2026-11-28T05:55:46Z"
+        },
+        {
+          "id": 140882806384,
+          "name": "atlas (census-c)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195099,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:48:22Z",
+          "started": "2026-11-28T05:48:24Z",
+          "completed": "2026-11-28T06:06:39Z"
+        },
+        {
+          "id": 140883455629,
+          "name": "atlas (cert4-replay)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195103,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:51:12Z",
+          "started": "2026-11-28T05:51:13Z",
+          "completed": "2026-11-28T05:54:27Z"
+        },
+        {
+          "id": 140885113149,
+          "name": "atlas (closure)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195152,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:58:44Z",
+          "started": "2026-11-28T05:58:47Z",
+          "completed": "2026-11-28T06:03:48Z"
+        },
+        {
+          "id": 140886315689,
+          "name": "atlas (pairs-c)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195160,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:03:48Z",
+          "started": "2026-11-28T06:03:50Z",
+          "completed": "2026-11-28T06:16:51Z"
+        },
+        {
+          "id": 140886315712,
+          "name": "atlas (pairs-b)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195162,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:03:48Z",
+          "started": "2026-11-28T06:03:50Z",
+          "completed": "2026-11-28T06:15:59Z"
+        },
+        {
+          "id": 140886315721,
+          "name": "atlas (pairs-a)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195161,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:03:48Z",
+          "started": "2026-11-28T06:03:50Z",
+          "completed": "2026-11-28T06:16:38Z"
+        },
+        {
+          "id": 140886315736,
+          "name": "atlas (orbit)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195164,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:03:48Z",
+          "started": "2026-11-28T06:03:50Z",
+          "completed": "2026-11-28T06:15:15Z"
+        },
+        {
+          "id": 140886315746,
+          "name": "atlas (pairs-d)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195163,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:03:48Z",
+          "started": "2026-11-28T06:03:50Z",
+          "completed": "2026-11-28T06:15:47Z"
+        },
+        {
+          "id": 140888077596,
+          "name": "just vv (bdd-bootstrap-print)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195186,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:32:46Z"
+        },
+        {
+          "id": 140888077600,
+          "name": "just vv (bdd-bootstrap-lexicon-lse)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195184,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:18:06Z"
+        },
+        {
+          "id": 140888077604,
+          "name": "just vv (bdd-bootstrap-package)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195185,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:13Z",
+          "completed": "2026-11-28T06:22:28Z"
+        },
+        {
+          "id": 140888077610,
+          "name": "just vv (bdd-bootstrap-check)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195191,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:13Z",
+          "completed": "2026-11-28T06:20:20Z"
+        },
+        {
+          "id": 140888077617,
+          "name": "just vv (bdd-bootstrap-tooling-latex)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195199,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:21:57Z"
+        },
+        {
+          "id": 140888077623,
+          "name": "just vv (bdd-bootstrap-runtime)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195192,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:18:36Z"
+        },
+        {
+          "id": 140888077630,
+          "name": "just vv (bdd-bootstrap-project-text)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195193,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:13Z",
+          "completed": "2026-11-28T06:16:55Z"
+        },
+        {
+          "id": 140888077633,
+          "name": "just vv (bdd-bootstrap-gnaf)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195196,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:16:08Z"
+        },
+        {
+          "id": 140888077635,
+          "name": "just vv (bdd-bootstrap-moves)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195194,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:22:35Z"
+        },
+        {
+          "id": 140888077637,
+          "name": "just vv (bdd-bootstrap-lexicon-lre)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195198,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:17:13Z"
+        },
+        {
+          "id": 140888077640,
+          "name": "just vv (bdd-bootstrap-validate)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195188,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:27:38Z"
+        },
+        {
+          "id": 140888077646,
+          "name": "just vv (bdd-bootstrap-surface-doc)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195187,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:20:02Z"
+        },
+        {
+          "id": 140888077647,
+          "name": "just vv (bdd-bootstrap-assemble)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195190,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:20:45Z"
+        },
+        {
+          "id": 140888077658,
+          "name": "just vv (bdd-bootstrap-surface-lex)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195207,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:18:50Z"
+        },
+        {
+          "id": 140888077663,
+          "name": "just vv (bdd-bootstrap-succeed)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195208,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:17:13Z"
+        },
+        {
+          "id": 140888077666,
+          "name": "just vv (bdd-bootstrap-surface-tooling)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195189,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:19:24Z"
+        },
+        {
+          "id": 140888077672,
+          "name": "just vv (bdd-bootstrap-structural-grammar)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195201,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:13Z",
+          "completed": "2026-11-28T06:23:52Z"
+        },
+        {
+          "id": 140888077676,
+          "name": "just vv (bdd-bootstrap-lower)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195202,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:13Z",
+          "completed": "2026-11-28T06:40:43Z"
+        },
+        {
+          "id": 140888077679,
+          "name": "just vv (bdd-bootstrap-bodies)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195200,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:13Z",
+          "completed": "2026-11-28T06:17:07Z"
+        },
+        {
+          "id": 140888077696,
+          "name": "just vv (bdd-bootstrap-loops)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195195,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:18:58Z"
+        },
+        {
+          "id": 140888077747,
+          "name": "just vv (bdd-bootstrap-toml-read)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195209,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:16:17Z"
+        },
+        {
+          "id": 140888077750,
+          "name": "just vv (bdd-bootstrap-lse-scopes)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195197,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:18:34Z"
+        },
+        {
+          "id": 140888077758,
+          "name": "just vv (bdd-bootstrap-surface-generic)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195211,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:13Z",
+          "completed": "2026-11-28T06:18:28Z"
+        },
+        {
+          "id": 140888077772,
+          "name": "just vv (bdd-bootstrap-package-ref)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195206,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:13Z",
+          "completed": "2026-11-28T06:16:27Z"
+        },
+        {
+          "id": 140888077773,
+          "name": "just vv (bdd-bootstrap-lexicon-schema)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195215,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:17:40Z"
+        },
+        {
+          "id": 140888077784,
+          "name": "just vv (bdd-bootstrap-lock-text)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195210,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:17:03Z"
+        },
+        {
+          "id": 140888077788,
+          "name": "just vv (bdd-bootstrap-semantic-read)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195204,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:48:58Z"
+        },
+        {
+          "id": 140888077805,
+          "name": "just vv (bdd-bootstrap-proposition-terms)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195218,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:30Z",
+          "completed": "2026-11-28T06:18:25Z"
+        },
+        {
+          "id": 140888077813,
+          "name": "just vv (bdd-bootstrap-lexicon-entry)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195216,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:13Z",
+          "completed": "2026-11-28T06:16:26Z"
+        },
+        {
+          "id": 140888077816,
+          "name": "just vv (bdd-bootstrap-core-read)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195214,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:21:20Z"
+        },
+        {
+          "id": 140888077819,
+          "name": "just vv (bdd-bootstrap-manifest-text)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195203,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:13Z",
+          "completed": "2026-11-28T06:16:57Z"
+        },
+        {
+          "id": 140888077826,
+          "name": "just vv (bdd-bootstrap-semantic-print)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195213,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T07:04:52Z"
+        },
+        {
+          "id": 140888077828,
+          "name": "just vv (bdd-bootstrap-surface-module)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195205,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:19:55Z"
+        },
+        {
+          "id": 140888077831,
+          "name": "just vv (bdd-bootstrap-core-json)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195222,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:12:54Z",
+          "completed": "2026-11-28T06:32:11Z"
+        },
+        {
+          "id": 140888077833,
+          "name": "just vv (bdd-bootstrap-terms)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195227,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:15:37Z",
+          "completed": "2026-11-28T06:21:11Z"
+        },
+        {
+          "id": 140888077835,
+          "name": "just vv (bdd-bootstrap-grammar-proof)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195223,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:12:55Z",
+          "completed": "2026-11-28T06:19:37Z"
+        },
+        {
+          "id": 140888077836,
+          "name": "just vv (bdd-bootstrap-cli-output)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195217,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:18:09Z"
+        },
+        {
+          "id": 140888077838,
+          "name": "just vv (bdd-bootstrap-lse-types)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195220,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:12:33Z",
+          "completed": "2026-11-28T06:20:02Z"
+        },
+        {
+          "id": 140888077844,
+          "name": "just vv (bdd-bootstrap-core-print)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195229,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:15:52Z",
+          "completed": "2026-11-28T06:36:55Z"
+        },
+        {
+          "id": 140888077849,
+          "name": "just vv (bdd-bootstrap-diagnostics)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195224,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:13:18Z",
+          "completed": "2026-11-28T06:19:33Z"
+        },
+        {
+          "id": 140888077851,
+          "name": "just vv (bdd-bootstrap-grammar-math)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195230,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:15:57Z",
+          "completed": "2026-11-28T06:22:02Z"
+        },
+        {
+          "id": 140888077858,
+          "name": "just vv (bdd-bootstrap-content-id)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195212,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:11:10Z",
+          "started": "2026-11-28T06:11:12Z",
+          "completed": "2026-11-28T06:18:16Z"
+        },
+        {
+          "id": 140889433288,
+          "name": "atlas (join)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195234,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T06:16:51Z",
+          "started": "2026-11-28T06:16:53Z",
+          "completed": "2026-11-28T06:18:33Z"
+        },
+        {
+          "id": 140902718715,
+          "name": "build and non-Lean tests (aarch64-unknown-linux-gnu)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195502,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T07:13:05Z",
+          "started": "2026-11-28T07:13:07Z",
+          "completed": "2026-11-28T07:13:37Z"
+        },
+        {
+          "id": 140902805350,
+          "name": "build and non-Lean tests (aarch64-apple-darwin)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195505,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T07:13:26Z",
+          "started": "2026-11-28T07:13:28Z",
+          "completed": "2026-11-28T07:13:55Z"
+        },
+        {
+          "id": 140915133006,
+          "name": "build and non-Lean tests (x86_64-pc-windows-msvc)",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000195796,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T08:06:13Z",
+          "started": "2026-11-28T08:06:16Z",
+          "completed": "2026-11-28T08:06:46Z"
+        }
+      ],
+      "metrics": {
+        "seconds": 126877,
+        "allocated": 91,
+        "byRunner": {
+          "ubuntu-24.04": {
+            "seconds": 64839,
+            "roundedMinutes": 1120,
+            "jobs": 76
+          },
+          "macos-15": {
+            "seconds": 17049,
+            "roundedMinutes": 287,
+            "jobs": 5
+          },
+          "windows-2022": {
+            "seconds": 28341,
+            "roundedMinutes": 475,
+            "jobs": 5
+          },
+          "ubuntu-24.04-arm": {
+            "seconds": 16648,
+            "roundedMinutes": 280,
+            "jobs": 5
+          }
+        },
+        "byConclusion": {
+          "success": 91,
+          "skipped": 3
+        },
+        "standard": 30.664,
+        "shape": 43.924,
+        "wall": 10425
+      }
+    },
+    {
+      "id": 46111078808,
+      "run": {
+        "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+        "attempt": 1,
+        "created": "2026-11-28T05:13:01Z",
+        "updated": "2026-11-28T05:20:05Z",
+        "event": "pull_request",
+        "status": "completed",
+        "conclusion": "success",
+        "name": "reproducibility"
+      },
+      "count": 1,
+      "raw": [
+        {
+          "id": 140874525904,
+          "name": "repro",
+          "attempt": 1,
+          "head": "6fd9eb2e0f3e201b381f85caff4f465a362584c0",
+          "runner": 1000194952,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T05:13:02Z",
+          "started": "2026-11-28T05:13:04Z",
+          "completed": "2026-11-28T05:20:04Z"
+        }
+      ],
+      "metrics": {
+        "seconds": 420,
+        "allocated": 1,
+        "byRunner": {
+          "ubuntu-24.04": {
+            "seconds": 420,
+            "roundedMinutes": 7,
+            "jobs": 1
+          }
+        },
+        "byConclusion": {
+          "success": 1
+        },
+        "standard": 0.042,
+        "shape": 0.084,
+        "wall": 423
+      }
+    },
+    {
+      "id": 46124408805,
+      "run": {
+        "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+        "attempt": 1,
+        "created": "2026-11-28T08:08:30Z",
+        "updated": "2026-11-28T11:52:25Z",
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "name": "ci"
+      },
+      "count": 25,
+      "raw": [
+        {
+          "id": 140915691958,
+          "name": "plan",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": 1000195801,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T08:08:30Z",
+          "started": "2026-11-28T08:08:32Z",
+          "completed": "2026-11-28T08:09:29Z"
+        },
+        {
+          "id": 140915931993,
+          "name": "honesty",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": 1000195802,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T08:09:29Z",
+          "started": "2026-11-28T08:09:31Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916904884,
+          "name": "Intel test construction and local targets",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": 1000195811,
+          "labels": [
+            "macos-15-intel"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:28Z",
+          "completed": "2026-11-28T08:27:50Z"
+        },
+        {
+          "id": 140916906140,
+          "name": "atlas (prefix)",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916906161,
+          "name": "Linux arm64 tests (${{ matrix.lane }})",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04-arm"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916906399,
+          "name": "atlas (${{ matrix.shard }})",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916906429,
+          "name": "atlas (cert4)",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916906481,
+          "name": "build and non-Lean tests (aarch64-apple-darwin)",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916906663,
+          "name": "atlas (closure)",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916906670,
+          "name": "just vv (${{ matrix.part }})",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916906681,
+          "name": "macOS arm64 tests (${{ matrix.lane }})",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "macos-15"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916906719,
+          "name": "bootstrap export",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916906849,
+          "name": "Windows tests (${{ matrix.lane }})",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "windows-2022"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916906914,
+          "name": "build and non-Lean tests (aarch64-unknown-linux-gnu)",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916906925,
+          "name": "atlas (${{ matrix.shard }})",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916907007,
+          "name": "just vv (${{ matrix.part }})",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916907043,
+          "name": "atlas (join)",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916907210,
+          "name": "build and non-Lean tests (x86_64-pc-windows-msvc)",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916907385,
+          "name": "atlas (cert4-replay)",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140916907467,
+          "name": "atlas (${{ matrix.shard }})",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:13:26Z",
+          "started": "2026-11-28T08:13:26Z",
+          "completed": "2026-11-28T08:13:26Z"
+        },
+        {
+          "id": 140920397667,
+          "name": "Intel conformance (moves)",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": 1000195843,
+          "labels": [
+            "macos-15-intel"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T08:27:50Z",
+          "started": "2026-11-28T08:27:53Z",
+          "completed": "2026-11-28T09:48:07Z"
+        },
+        {
+          "id": 140920397685,
+          "name": "Intel conformance (validate)",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": 1000195841,
+          "labels": [
+            "macos-15-intel"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T08:27:50Z",
+          "started": "2026-11-28T08:27:53Z",
+          "completed": "2026-11-28T10:34:13Z"
+        },
+        {
+          "id": 140920397691,
+          "name": "Intel conformance (lower)",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": 1000195842,
+          "labels": [
+            "macos-15-intel"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T08:27:50Z",
+          "started": "2026-11-28T08:27:54Z",
+          "completed": "2026-11-28T11:51:34Z"
+        },
+        {
+          "id": 140920397705,
+          "name": "Intel conformance (print)",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": 1000195844,
+          "labels": [
+            "macos-15-intel"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T08:27:50Z",
+          "started": "2026-11-28T08:27:52Z",
+          "completed": "2026-11-28T09:44:54Z"
+        },
+        {
+          "id": 140969276699,
+          "name": "build and non-Lean tests (x86_64-apple-darwin)",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": 1000196210,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T11:51:34Z",
+          "started": "2026-11-28T11:51:37Z",
+          "completed": "2026-11-28T11:52:24Z"
+        }
+      ],
+      "metrics": {
+        "seconds": 30437,
+        "allocated": 8,
+        "byRunner": {
+          "ubuntu-24.04": {
+            "seconds": 339,
+            "roundedMinutes": 6,
+            "jobs": 3
+          },
+          "macos-15-intel": {
+            "seconds": 30098,
+            "roundedMinutes": 505,
+            "jobs": 5
+          }
+        },
+        "byConclusion": {
+          "success": 8,
+          "skipped": 17
+        },
+        "standard": 31.346,
+        "shape": 31.382,
+        "wall": 13434
+      }
+    },
+    {
+      "id": 46124408747,
+      "run": {
+        "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+        "attempt": 1,
+        "created": "2026-11-28T08:08:30Z",
+        "updated": "2026-11-28T08:09:29Z",
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "name": "tag"
+      },
+      "count": 2,
+      "raw": [
+        {
+          "id": 140915691707,
+          "name": "tag a cut",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": 1000195798,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T08:08:30Z",
+          "started": "2026-11-28T08:08:32Z",
+          "completed": "2026-11-28T08:09:28Z"
+        },
+        {
+          "id": 140915930545,
+          "name": "carry the line to main",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:09:29Z",
+          "started": "2026-11-28T08:09:29Z",
+          "completed": "2026-11-28T08:09:29Z"
+        }
+      ],
+      "metrics": {
+        "seconds": 56,
+        "allocated": 1,
+        "byRunner": {
+          "ubuntu-24.04": {
+            "seconds": 56,
+            "roundedMinutes": 1,
+            "jobs": 1
+          }
+        },
+        "byConclusion": {
+          "success": 1,
+          "skipped": 1
+        },
+        "standard": 0.006,
+        "shape": 0.012,
+        "wall": 58
+      }
+    },
+    {
+      "id": 46124408814,
+      "run": {
+        "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+        "attempt": 1,
+        "created": "2026-11-28T08:08:30Z",
+        "updated": "2026-11-28T08:09:57Z",
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "name": "forward"
+      },
+      "count": 2,
+      "raw": [
+        {
+          "id": 140915691833,
+          "name": "forward merge",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": 1000195799,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T08:08:30Z",
+          "started": "2026-11-28T08:08:32Z",
+          "completed": "2026-11-28T08:09:56Z"
+        },
+        {
+          "id": 140916049065,
+          "name": "regenerate",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": null,
+          "labels": [],
+          "status": "completed",
+          "conclusion": "skipped",
+          "created": "2026-11-28T08:09:57Z",
+          "started": "2026-11-28T08:09:57Z",
+          "completed": "2026-11-28T08:09:56Z"
+        }
+      ],
+      "metrics": {
+        "seconds": 84,
+        "allocated": 1,
+        "byRunner": {
+          "ubuntu-24.04": {
+            "seconds": 84,
+            "roundedMinutes": 2,
+            "jobs": 1
+          }
+        },
+        "byConclusion": {
+          "success": 1,
+          "skipped": 1
+        },
+        "standard": 0.012,
+        "shape": 0.024,
+        "wall": 86
+      }
+    },
+    {
+      "id": 46124408833,
+      "run": {
+        "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+        "attempt": 1,
+        "created": "2026-11-28T08:08:30Z",
+        "updated": "2026-11-28T08:13:30Z",
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "name": "reproducibility"
+      },
+      "count": 1,
+      "raw": [
+        {
+          "id": 140915691865,
+          "name": "repro",
+          "attempt": 1,
+          "head": "c9e05139c03f54f02d8172ea45581656cdef9bdc",
+          "runner": 1000195800,
+          "labels": [
+            "ubuntu-24.04"
+          ],
+          "status": "completed",
+          "conclusion": "success",
+          "created": "2026-11-28T08:08:30Z",
+          "started": "2026-11-28T08:08:32Z",
+          "completed": "2026-11-28T08:13:29Z"
+        }
+      ],
+      "metrics": {
+        "seconds": 297,
+        "allocated": 1,
+        "byRunner": {
+          "ubuntu-24.04": {
+            "seconds": 297,
+            "roundedMinutes": 5,
+            "jobs": 1
+          }
+        },
+        "byConclusion": {
+          "success": 1
+        },
+        "standard": 0.03,
+        "shape": 0.06,
+        "wall": 299
+      }
+    }
+  ]
+}
