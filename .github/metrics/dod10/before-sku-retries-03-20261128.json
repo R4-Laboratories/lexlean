@@ -1,0 +1,28 @@
+{
+  "schema": "lexlean/before-sku-retry-tranche/1",
+  "scope": "Historical multi-attempt runs 6–7 of seven from frozen cohort; explicit per-attempt pages; execution-origin dedupe on name, labels, start and completion plus same runner and success status; no actual billing. Frozen run metadata not independently re-read.",
+  "baselineBlob": "6978133b5e434f922ec1cd807e9a741165af3ab7",
+  "costBlob": "eac107477745061bc74cb307746dc18b6548f3a7",
+  "rateDate": "2026-11-28",
+  "rates": {
+    "ubuntu-24.04": 0.006,
+    "ubuntu-24.04-arm": 0.005,
+    "windows-2022": 0.01,
+    "macos-15": 0.062,
+    "macos-15-intel": 0.062
+  },
+  "results": [
+    {
+      "status": "UNAVAILABLE_OR_REFUSED",
+      "id": 43709771141,
+      "pr": 551,
+      "reason": "UNKNOWN: Error code: UNKNOWN; Error: ReadTimeout: "
+    },
+    {
+      "status": "UNAVAILABLE_OR_REFUSED",
+      "id": 43582153525,
+      "pr": 405,
+      "reason": "UNKNOWN: Error code: UNKNOWN; Error: ReadTimeout: "
+    }
+  ]
+}
